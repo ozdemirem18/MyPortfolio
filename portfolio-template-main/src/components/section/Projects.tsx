@@ -246,7 +246,7 @@ const Projects = () => {
     {
       title: "AI Lifestyle Coach Agent",
       description: "A real-time, AI-powered fitness companion that uses computer vision (MediaPipe & OpenCV) for pose correction, tracks daily health metrics, and provides personalized LLM coaching",
-      technologies: ["Python", "FastAPI", "MediaPipe", "MongoDB","OpenCV","SQLite","Ollama","Tkinter"],
+      technologies: ["Python", "FastAPI", "MediaPipe", "MongoDB", "OpenCV", "SQLite", "Ollama", "Tkinter"],
       icon: comingSoon,
       detailsUrl: "/projects/ai-lifestyle-coach-agent",
       githubUrl: "https://github.com/ozdemirem18/AI-Lifestyle-Coach-Agent"
@@ -268,7 +268,15 @@ const Projects = () => {
       liveUrl: "https://ai-job-matcher-five-sigma.vercel.app/",
       githubUrl: "https://github.com/EmreGuezel/AI-Job-Matcher"
     },
-
+    {
+      title: "Pomo Bunny",
+      description: "An AI-powered Pomodoro productivity workspace and Manifest V3 Chrome Extension that splits big goals into 25-minute tasks using Ollama LLM + NLP, tracks cross-tab focus, and delivers Pandas-backed AI coaching.",
+      technologies: ["Python", "FastAPI", "SQLite", "Pandas", "Ollama", "Chrome Extension", "JavaScript", "Render"],
+      icon: comingSoon,
+      detailsUrl: "https://github.com/ozdemirem18/Pomo-Bunny#readme",
+      liveUrl: "https://pomo-bunny.onrender.com/",
+      githubUrl: "https://github.com/ozdemirem18/Pomo-Bunny"
+    }
   ];
 
   // Calculate carousel pagination

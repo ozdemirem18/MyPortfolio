@@ -9,7 +9,7 @@ export const socialLinks = {
     projectOne: 'https://github.com/ozdemirem18',
     projectTwo: 'https://github.com/ozdemirem18',
     projectThree: 'https://github.com/ozdemirem18',
-    projectFour: 'https://github.com/ozdemirem18',
+    projectFour: 'https://github.com/ozdemirem18/Pomo-Bunny',
   },
   
   // Formatted display names
